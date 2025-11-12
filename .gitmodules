@@ -1,0 +1,9 @@
+[submodule "Monkdb_FTS"]
+	path = Monkdb_FTS
+	url = https://github.com/Upashana123/Monkdb_FTS.git
+[submodule "Vector_database_Monkdb"]
+	path = Vector_database_Monkdb
+	url = https://github.com/Upashana123/Vector_database_Monkdb.git
+[submodule "monkdb_geospatial"]
+	path = monkdb_geospatial
+	url = https://github.com/biswaprusty/monkdb_geospatial.git
