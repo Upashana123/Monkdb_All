@@ -10,3 +10,6 @@
 [submodule "Rollback"]
 	path = Rollback
 	url = https://github.com/Upashana123/Rollback.git
+[submodule "Monkdb_weather_prediction"]
+	path = Monkdb_weather_prediction
+	url = https://github.com/Upashana123/Monkdb_weather_prediction.git
